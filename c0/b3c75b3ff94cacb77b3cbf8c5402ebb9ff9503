@@ -1,0 +1,26 @@
+docker/ubuntu-legacy-tests.dockerfile
+  h_81d812df69070d 1,7,23
+.github/workflows/nodejs.yml
+  h_81d812df69070d 10
+package.json
+  h_81d812df69070d 36
+test/debug.ts
+  h_81d812df69070d 38,42,46
+docker/ubuntu-latest-tests.dockerfile
+  h_81d812df69070d 7,23
+CMakeLists.txt
+  h_81d812df69070d 1,18,24-36,39,51
+package-lock.json
+  h_81d812df69070d 40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c0b3c75b3ff94cacb77b3cbf8c5402ebb9ff9503",
+  "prompts": {},
+  "humans": {
+    "h_81d812df69070d": {
+      "author": "Alex <aleksandr.fedorov@eckoh.com>"
+    }
+  }
+}
