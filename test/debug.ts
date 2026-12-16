@@ -12,7 +12,6 @@ function comparator(a: number, b: number): number {
   }
 }
 
-
 function initBtree() {
   const btree = new BTree<number, number>(comparator);
 
@@ -36,12 +35,15 @@ const res2: boolean = btree.has(40);
 const btreeref: BTree<number, number> = btree.set(40, 40);
 
 const arr1: string[] = btree.map((k, v) => "" + k +"-"+ v);
+
 console.log(arr1);
 
 const arr: string = btree.reduce<string>((prev, v, k, idx) => prev+idx+k+v, "");
+
 console.log(arr);
 
 const arr2 = btree.filter((v, k, idx) => k > 50);
+
 console.log(arr2.toMap(), btree.toMap());
 
 btree.forEach((...argv) => {

@@ -1,10 +1,10 @@
-FROM ubuntu:focal
+FROM ubuntu:jammy
 
 ENV TZ=UTC
 ENV DEV_USER=developer
 ENV DEV_HOME=/home/${DEV_USER}
 ENV DEV_PATH=${DEV_HOME}/dev
-ENV NODE_VERSION=20
+ENV NODE_VERSION=22
 
 RUN ln -snf /usr/share/zoneinfo/$TZ /etc/localtime && \
   echo $TZ > /etc/timezone && \
@@ -20,4 +20,4 @@ RUN ln -snf /usr/share/zoneinfo/$TZ /etc/localtime && \
 USER ${DEV_USER}
 WORKDIR ${DEV_PATH}
 
-ENTRYPOINT ./test/test.sh
+ENTRYPOINT exec ./test/test.sh
