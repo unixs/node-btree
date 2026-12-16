@@ -1,0 +1,17 @@
+Makefile
+  h_81d812df69070d 36
+  h_81d812df69070d 20,65,69
+.github/workflows/nodejs.yml
+  h_81d812df69070d 24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9a4c1802fee3eb4c3ea893edbfc8ec2e779227e3",
+  "prompts": {},
+  "humans": {
+    "h_81d812df69070d": {
+      "author": "Alex <aleksandr.fedorov@eckoh.com>"
+    }
+  }
+}
