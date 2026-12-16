@@ -17,7 +17,7 @@ BUILD_DIR=build
 COVERAGE_DIR=coverage
 COVERAGE_REPORT=$(COVERAGE_DIR)/index.html
 
-default_target: docker-build-all
+default_target: build
 .PHONY : default_target
 
 
@@ -33,7 +33,7 @@ build-debug:
 	npx cmake-js build -D
 .PHONY : build-debug
 
-build:
+build: clean
 	npx cmake-js build
 .PHONY : build
 
@@ -62,11 +62,11 @@ docker-push: docker-push-latest docker-push-legacy
 .PHONY : docker-push
 
 
-docker-test-latest: docker-build-latest
+docker-test-latest:
 	docker run -it --rm -h $(LATEST_TAG) -v $(VOLUME) $(REPO):$(LATEST_TAG)
 .PHONY : docker-test-latest
 
-docker-test-legacy: docker-build-legacy
+docker-test-legacy:
 	docker run -it --rm -h $(LEGACY_TAG) -v $(VOLUME) $(REPO):$(LEGACY_TAG)
 .PHONY : docker-test-legacy
 
