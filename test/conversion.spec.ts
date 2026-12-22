@@ -1,6 +1,6 @@
-import { BTree } from "..";
+import { beforeEach, expect, it } from "vitest";
 
-import { modernDescribe } from "./common";
+import { BTree, describe } from "./common";
 
 function comparator(a: number, b: number) {
   if (a > b) {
@@ -26,8 +26,6 @@ function initBtree() {
   return btree;
 }
 
-modernDescribe(describe);
-
 describe("Conversion methods", () => {
   let btree: BTree<number, number>;
 
@@ -37,7 +35,6 @@ describe("Conversion methods", () => {
 
   it.todo("Dummy test");
 
-  // @ts-expect-error 2339
   describe.modern("Modern methods", () => {
     describe("toMap()", () => {
       it("toMap() should be callable", () => {

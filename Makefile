@@ -70,26 +70,26 @@ docker-test-legacy:
 	docker run -it --rm -h $(LEGACY_TAG) -v $(VOLUME) $(REPO):$(LEGACY_TAG)
 .PHONY : docker-test-legacy
 
-test-jest: rebuild
+test-vitest: rebuild
 	npm test
-.PHONY : test-jest
+.PHONY : test-vitest
 
-test-jest-debug: rebuild-debug
+test-vitest-debug: rebuild-debug
 	NODE_ENV=development npm test
-.PHONY : test-jest-debug
+.PHONY : test-vitest-debug
 
 docker-test: docker-test-legacy docker-test-latest
 .PHONY : docker-test
 
-test: docker-test-legacy docker-test-latest test-jest coverage
-.PHONY : test
+test-all: docker-test-legacy docker-test-latest test-vitest coverage
+.PHONY : test-all
 
 
-coverage: test-jest-debug
+coverage: test-vitest-debug
 	cd build && ctest -VV
 .PHONY : coverage
 
-coverage-html: clean-coverage test-jest-debug
+coverage-html: clean-coverage test-vitest-debug
 	mkdir $(COVERAGE_DIR)
 	gcovr --print-summary --html --html-details -o $(COVERAGE_REPORT) -r . $(BUILD_DIR)
 .PHONY : coverage-html

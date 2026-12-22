@@ -1,4 +1,6 @@
-const { GLIB_VERSION } = require("..");
+import { describe, expect, it } from "vitest";
+
+import { GLIB_VERSION } from "./common";
 
 describe("GLIB introspection", () => {
   describe("Version", () => {

@@ -1,9 +1,8 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
-import { BTree } from "..";
-import { comparator, initBtree, initGenerator, modernDescribe, MSG_TOO_FEW_ARGUMENTS } from "./common";
+import { beforeEach, expect, it } from "vitest";
 
-modernDescribe(describe);
+import { BTree, comparator, describe, initBtree, initGenerator, MSG_TOO_FEW_ARGUMENTS } from "./common";
 
 describe("Extra methods", () => {
   describe("filter()", () => {
@@ -270,7 +269,6 @@ describe("Extra methods", () => {
       expect(result[2]).toBeUndefined();
     });
 
-    // @ts-expect-error 2339
     describe.modern("Extraction methods", () => {
       let btree: BTree<string, number>;
 

@@ -131,6 +131,7 @@ declare namespace GLIB_VERSION {
   const MAJOR: number;
   const MINOR: number;
   const PATCH: number;
+  const FULL: string;
 
   /**
    * Returns true if libglib2 version >= 2.68

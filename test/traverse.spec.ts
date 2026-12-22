@@ -1,12 +1,10 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
-import { BTree } from "..";
-import { comparator, createBTree, initBtree, modernDescribe, MSG_TOO_FEW_ARGUMENTS } from "./common";
+import { expect, it } from "vitest";
 
-modernDescribe(describe);
+import { BTree, comparator, createBTree, describe, initBtree, MSG_TOO_FEW_ARGUMENTS } from "./common";
 
 describe("Traverse", () => {
-  // @ts-expect-error 2339
   describe.modern("Iterator interface", () => {
     it("has next method", () => {
       const btree = createBTree().btree;
@@ -332,7 +330,6 @@ describe("Traverse", () => {
       });
     });
 
-    // @ts-expect-error 2339
     describe.modern("Itrators", () => {
       it("Should be iterable by for-of", () => {
         const btree = new BTree(comparator);

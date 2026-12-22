@@ -1,8 +1,6 @@
-import { BTree } from "..";
+import { expect, it } from "vitest";
 
-import { comparator, initBtree, modernDescribe, MSG_TOO_FEW_ARGUMENTS } from "./common";
-
-modernDescribe(describe);
+import { BTree, comparator, describe, initBtree, MSG_TOO_FEW_ARGUMENTS } from "./common";
 
 describe("Introspection", () => {
   it("Respond to Symbol.toStringTag", () => {

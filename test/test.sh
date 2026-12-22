@@ -3,6 +3,6 @@
 set -e
 
 make install-deps
-make test-jest
+make test-vitest
 make coverage
 echo "Ok."

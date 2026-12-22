@@ -6,7 +6,8 @@
   "types": "./types/btree.d.ts",
   "scripts": {
     "install": "cmake-js compile",
-    "test": "jest -w 1 -c test/config/jest.config.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
     "lint": "eslint test",
     "build-debug": "cmake-js clean && cmake-js -D",
     "coverage": "ctest --test-dir build -VV"
@@ -48,20 +49,17 @@
   },
   "devDependencies": {
     "@eslint/js": "~10.0",
-    "@types/jest": "~29.5",
-    "@types/node": "~20",
+    "@types/node": "^24.19.5",
+    "@vitest/coverage-v8": "^5.1.2",
     "eslint": "~10.17",
     "eslint-config-prettier": "~10.2",
-    "eslint-plugin-jest": "~29.17",
     "eslint-plugin-prettier": "~5.5",
     "globals": "~16",
-    "jest": "~29.7",
     "prettier": "~3.3",
     "prettier-plugin-brace-style": "^0.6.2",
-    "ts-jest": "~29.2",
-    "ts-node": "~10.9",
     "typescript": "~5.5",
-    "typescript-eslint": "~8.76"
+    "typescript-eslint": "~8.76",
+    "vitest": "^5.1.2"
   },
   "optionalDependencies": {
     "fsevents": "~2"

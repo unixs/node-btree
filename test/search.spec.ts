@@ -1,5 +1,8 @@
-import { BinaryTreeExt, BTree } from "..";
-import { modernDescribe } from "./common";
+import { beforeAll, beforeEach, expect, it } from "vitest";
+
+import type { BinaryTreeExt } from "..";
+
+import { BTree, describe } from "./common";
 
 function comparator(a: number, b: number) {
   if (a > b) {
@@ -26,9 +29,6 @@ function initBtree() {
   return btree;
 }
 
-modernDescribe(describe);
-
-// @ts-expect-error 2339
 describe.modern("Search methods", () => {
   let btree: BinaryTreeExt<number, number>;
 

@@ -1,7 +1,6 @@
 import { defineConfig } from "eslint/config";
 import js from "@eslint/js";
 import tseslint from "typescript-eslint";
-import jest from "eslint-plugin-jest";
 import eslintPluginPrettierRecommended from "eslint-plugin-prettier/recommended";
 import globals from "globals";
 
@@ -11,12 +10,21 @@ export default defineConfig(
     ignores: ["build/**", "coverage/**", "lib/**", "types/**"],
   },
   {
+    name: "node-btree/config",
+    files: ["vitest.config.mts"],
+    extends: [js.configs.recommended, tseslint.configs.recommended, eslintPluginPrettierRecommended],
+    languageOptions: {
+      globals: {
+        ...globals.node,
+      },
+    },
+  },
+  {
     name: "node-btree/tests",
-    files: ["test/**/*.{js,ts}"],
+    files: ["test/**/*.{js,ts,mts}"],
     extends: [
       js.configs.recommended,
       tseslint.configs.recommended,
-      jest.configs["flat/recommended"],
       eslintPluginPrettierRecommended,
     ],
     languageOptions: {
@@ -49,7 +57,6 @@ export default defineConfig(
       curly: "error",
       "vars-on-top": "error",
       "prefer-arrow-callback": ["warn", { allowNamedFunctions: true }],
-      "jest/no-disabled-tests": "off",
     },
   },
   {
