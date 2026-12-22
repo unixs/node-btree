@@ -86,7 +86,7 @@ describe("Traverse", () => {
         const checkIterator = check();
 
         btree.forEachReverse((val, key, idx, revIdx) => {
-          const check = checkIterator.next().value;
+          const check = checkIterator.next().value!;
 
           expect(key).toBe(check.key);
           expect(val).toBe(check.val);
@@ -223,7 +223,7 @@ describe("Traverse", () => {
         const checkIterator = check[Symbol.iterator]();
 
         btree.forEach((val, key) => {
-          const check = checkIterator.next().value;
+          const check = checkIterator.next().value!;
 
           expect(key).toBe(check.key);
           expect(val).toBe(check.val);
@@ -356,7 +356,7 @@ describe("Traverse", () => {
         const checkIterator = check[Symbol.iterator]();
 
         for (const [key, val] of btree) {
-          const check = checkIterator.next().value;
+          const check = checkIterator.next().value!;
 
           expect(key).toBe(check.key);
           expect(val).toBe(check.val);

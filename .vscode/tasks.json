@@ -38,19 +38,19 @@
     },
     {
       "type": "shell",
-      "label": "Jest tests",
+      "label": "Vitest tests",
       "command": "make",
       "args": [
-        "test-jest"
+        "test-vitest"
       ],
       "group": "test"
     },
     {
       "type": "shell",
-      "label": "Jest tests debug",
+      "label": "Vitest tests debug",
       "command": "make",
       "args": [
-        "test-jest-debug"
+        "test-vitest-debug"
       ],
       "group": "test"
     },

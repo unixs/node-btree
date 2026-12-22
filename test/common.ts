@@ -1,15 +1,14 @@
 import { describe as baseDescribe } from "vitest";
 import type { SuiteAPI } from "vitest";
 
+import type { BTree as BTreeType } from "..";
+
+// lib/index.js is CommonJS with `module.exports = binding`, so named ESM imports aren't detected
 import pkg from "..";
 
-type BTreeStatic = typeof import("..").BTree;
-type GLibVersion = typeof import("..").GLIB_VERSION;
+export const { BTree, GLIB_VERSION } = pkg;
 
-export const BTree = pkg.BTree as BTreeStatic;
-export const GLIB_VERSION = pkg.GLIB_VERSION as GLibVersion;
-
-export type BTree<K, V> = import("..").BTree<K, V>;
+export type BTree<K, V> = BTreeType<K, V>;
 
 export type ModernDescribe = SuiteAPI & { modern: SuiteAPI };
 

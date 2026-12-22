@@ -117,7 +117,7 @@ describe("Conversion methods", () => {
         expect(result.length).toBe(5);
 
         for (const [k, v] of result) {
-          const [key, val] = it.next().value;
+          const [key, val] = it.next().value!;
 
           expect(k).toBe(key);
           expect(v).toBe(val);
@@ -165,7 +165,7 @@ describe("Conversion methods", () => {
         expect(result.length).toBe(5);
 
         for (const { key, value } of result) {
-          const { key: k, value: v } = it.next().value;
+          const { key: k, value: v } = it.next().value!;
 
           expect(key).toBe(k);
           expect(value).toBe(v);

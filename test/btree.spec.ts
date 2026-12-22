@@ -126,9 +126,7 @@ describe("Static methods", () => {
       expect(btree.get(50)).toBe("50 bla-bla-bla");
     });
 
-    // Temporary skipped
-    // BUG: https://github.com/facebook/jest/issues/2549
-    it.skip("from() Map instance", () => {
+    it("from() Map instance", () => {
       const map = new Map();
 
       map.set(10, "10");

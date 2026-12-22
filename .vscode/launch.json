@@ -32,15 +32,14 @@
       ]
     },
     {
-      "name": "(gdb) Jest",
+      "name": "(gdb) Vitest",
       "type": "cppdbg",
       "request": "launch",
-      "program": "/opt/homebrew/opt/node@20/bin/node",
+      "program": "/opt/homebrew/opt/node@24/bin/node",
       "args": [
         "--expose-gc",
-        "node_modules/.bin/jest",
-        "-c",
-        "test/config/jest.config.js"
+        "node_modules/vitest/vitest.mjs",
+        "run"
       ],
       "stopAtEntry": false,
       "cwd": "${workspaceFolder}",
@@ -81,15 +80,12 @@
     {
       "type": "node",
       "request": "launch",
-      "name": "Jest All",
-      "program": "${workspaceFolder}/node_modules/.bin/jest",
-      // "args": ["--runInBand"],
+      "name": "Vitest All",
+      "program": "${workspaceFolder}/node_modules/vitest/vitest.mjs",
+      "args": ["run"],
       "console": "integratedTerminal",
       "internalConsoleOptions": "neverOpen",
-      "disableOptimisticBPs": true,
-      "windows": {
-        "program": "${workspaceFolder}/node_modules/jest/bin/jest",
-      }
+      "disableOptimisticBPs": true
     }
   ]
 }
