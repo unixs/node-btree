@@ -1,0 +1,45 @@
+test/traverse.spec.ts
+  s_77a73782127f76::t_37e2cc96ce3135 89,226,359
+tsconfig.json
+  s_77a73782127f76::t_b525182bc6965b 27,29
+  s_77a73782127f76::t_613f631af8421d 100-101
+  s_77a73782127f76::t_e456718e8050d8 14
+vitest.config.mts
+  s_77a73782127f76::t_613f631af8421d 5-6
+test/test.sh
+  s_77a73782127f76::t_613f631af8421d 6
+.vscode/launch.json
+  s_77a73782127f76::t_9342a3fc72543b 38
+  s_77a73782127f76::t_613f631af8421d 35,41-42,83-85,88
+.vscode/settings.json
+  s_77a73782127f76::t_613f631af8421d 9
+test/conversion.spec.ts
+  s_77a73782127f76::t_37e2cc96ce3135 120,168
+test/common.ts
+  s_77a73782127f76::t_613f631af8421d 4,6-7,9,11
+test/btree.spec.ts
+  s_77a73782127f76::t_613f631af8421d 129
+.vscode/tasks.json
+  s_77a73782127f76::t_613f631af8421d 41,44,50,53
+package.json
+  s_77a73782127f76::t_0f666666fffb4f 60-61
+  s_77a73782127f76::t_613f631af8421d 12,53
+package-lock.json
+  s_77a73782127f76::t_fb4f3e6ab0a420 24,31-32,701-703,707,711-713,718-721,734,750-752,756-759,775-777,781-782,797-799,803-804,815-817,832-834,838-840,857-859,871-873,877-880,909-911,916-918,933-935,939,2334,2454-2456,2468-2470,2474-2477,2492-2494
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4b0d1532fbdd4f4a6d2300af11297c24a6fe0314",
+  "prompts": {},
+  "sessions": {
+    "s_77a73782127f76": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d5ff7b358ffeXCGbSzHXXjfyO2",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Alex <aleksandr.fedorov@eckoh.com>"
+    }
+  }
+}
