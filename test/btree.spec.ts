@@ -1,5 +1,3 @@
-/* eslint-disable @typescript-eslint/no-explicit-any */
-
 import { BTree } from "..";
 
 import { comparator, initBtree, modernDescribe, MSG_TOO_FEW_ARGUMENTS } from "./common";

@@ -19,7 +19,7 @@ btree_export(napi_env env)
   NAPI_GLOBAL_SYM(env, "toStringTag", symbolToStringTag);
 
   // Instance props
-  napi_property_descriptor esBTreeProps[] = {
+  const napi_property_descriptor esBTreeProps[] = {
       DEF_V_PROP(symbolToStringTag, esToStringTag),
 
       // specific
@@ -70,7 +70,8 @@ btree_export(napi_env env)
   };
 
   // Static props
-  napi_property_descriptor staticProps[] = {DEF_METHOD("from", esStaticFrom)};
+  const napi_property_descriptor staticProps[] = {
+      DEF_METHOD("from", esStaticFrom)};
 
   NAPI_CALL(env, false,
             napi_define_class(env, ES_CLASS_NAME, NAPI_AUTO_LENGTH,
@@ -86,8 +87,14 @@ btree_export(napi_env env)
                                    (sizeof(staticProps) / sizeof(staticProps)),
                                    staticProps));
 
-  napi_property_descriptor descriptor = {
-      ES_CLASS_NAME, NULL, NULL, NULL, NULL, esBTreeClass, napi_default, NULL};
+  const napi_property_descriptor descriptor = {.utf8name = ES_CLASS_NAME,
+                                               .name = NULL,
+                                               .method = NULL,
+                                               .getter = NULL,
+                                               .setter = NULL,
+                                               .value = esBTreeClass,
+                                               .attributes = napi_default,
+                                               .data = NULL};
 
   return descriptor;
 }

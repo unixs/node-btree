@@ -144,7 +144,7 @@ esSet(napi_env env, napi_callback_info cbInfo)
 {
   napi_value esThis;
   size_t argc = 2, expectedArgc = argc;
-  napi_value argv[2], key, value, box;
+  napi_value argv[2], box;
 
   // Get es this
   NAPI_CALL(env, false,
@@ -155,8 +155,8 @@ esSet(napi_env env, napi_callback_info cbInfo)
     NAPI_CALL(env, false, napi_get_undefined(env, &argv[i]));
   }
 
-  key = argv[0];
-  value = argv[1];
+  napi_value key = argv[0];
+  napi_value value = argv[1];
 
   // Create box es object
   NAPI_CALL(env, false, napi_create_object(env, &box));

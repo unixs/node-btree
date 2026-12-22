@@ -1,7 +1,7 @@
 const { GLIB_VERSION } = require("..");
 
 describe("GLIB introspection", () => {
-  describe('Version', () => {
+  describe("Version", () => {
     it("field exists", () => {
       expect(GLIB_VERSION).toBeTruthy();
     });
@@ -22,7 +22,6 @@ describe("GLIB introspection", () => {
       expect(typeof GLIB_VERSION.PATCH).toBe("number");
     });
   });
-
 
   describe("hasGTreeNode()", () => {
     it("is function", () => {

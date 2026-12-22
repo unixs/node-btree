@@ -1,3 +1,5 @@
+/* eslint-disable @typescript-eslint/no-unused-vars */
+
 import { BTree } from "..";
 
 function comparator(a: number, b: number): number {
@@ -29,16 +31,16 @@ const btree = initBtree();
 
 const sz: number = btree.size;
 const ht: number = btree.height;
-const res1: number|undefined = btree.get(40);
+const res1: number | undefined = btree.get(40);
 const res: boolean = btree.delete(40);
 const res2: boolean = btree.has(40);
 const btreeref: BTree<number, number> = btree.set(40, 40);
 
-const arr1: string[] = btree.map((k, v) => "" + k +"-"+ v);
+const arr1: string[] = btree.map((k, v) => "" + k + "-" + v);
 
 console.log(arr1);
 
-const arr: string = btree.reduce<string>((prev, v, k, idx) => prev+idx+k+v, "");
+const arr: string = btree.reduce<string>((prev, v, k, idx) => prev + idx + k + v, "");
 
 console.log(arr);
 
@@ -58,11 +60,11 @@ btree.toArrays().forEach(([k, v]) => {
   console.log(k, v);
 });
 
-btree.toArray().forEach((obj) => {
+btree.toArray().forEach(obj => {
   console.log(obj);
 });
 
-btree.flatten().forEach((item) => {
+btree.flatten().forEach(item => {
   console.log(item);
 });
 
